@@ -150,3 +150,51 @@ Original style from softwaremaniacs.org (c) Ivan Sagalaev <Maniac@SoftwareManiac
 .xml .hljs-cdata {
   opacity: 0.5;
 }
+
+/* New stuff: Nano-style C syntax*/
+.language-c .hljs-keyword {
+    color: green;
+    filter: invert(1);
+}
+
+.language-grammer .hljs-title, .language-c .hljs-keyword-return {
+    color: magenta;
+    filter: invert(1);
+}
+
+.language-c .hljs-keyword-flow {
+    color: DarkGoldenRod;
+    filter: invert(1);
+}
+
+.language-c .hljs-number {
+    color: skyblue;
+    filter: invert(1);
+}
+
+.language-grammer .hljs-comment, .language-c .hljs-comment {
+    color: cyan;
+    filter: invert(1);
+}
+
+/* Phesudocode used for pl slides */
+.language-grammer .hljs-keyword, .language-c .hljs-keyword-match {
+    color: DarkGoldenRod;
+    filter: invert(1);
+}
+
+.hljs-keyword-regex {
+    color: steelblue;
+    filter: invert(1);
+}
+
+.language-c .hljs-custom-invalid {
+    color: gray;
+    filter: invert(1);
+}
+
+/*.language-c .hljs-keyword {
+    color: green;
+    filter: invert(1);
+}
+*/
